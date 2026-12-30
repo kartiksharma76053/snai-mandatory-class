@@ -1,3 +1,4 @@
 My is kartik sharma
 age = 19
 city = mandi
+bike=duke
