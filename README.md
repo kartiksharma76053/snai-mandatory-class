@@ -1,0 +1,1 @@
+# snai-mandatory-class
